@@ -1,0 +1,7 @@
+{
+  "expo": {
+    "name": "Formadora ToDo",
+    "slug": "formadora-todo",
+    "platforms": ["android", "ios", "web"]
+  }
+}
